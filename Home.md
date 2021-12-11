@@ -24,6 +24,7 @@ L'utilisation des données mobiles à travers le monde?
 - Concernant la répartition des tâches, vu qu'on a pas encore entammer la partie technique on a commencé dans un premier lieu par la recherche des méthodes qui vont nous permettre de récupérer un fichier csv de nos données et chercher les visualisations possibles qu'on pourra faire avec ces données. La répartition va permettre à chacun de participer à toutes les tâches surtout dans la partie codage.
 
 ## Scan des esquisses:
+### L'utilisation des données mobiles dans trois créneaux du jour:
 ![L'utilisation des données mobiles dans trois créneaux du jour.](https://media.discordapp.net/attachments/916635074865291324/918947428286205952/unknown.png?width=530&height=374)
-
+### Répartition de l'utilisation des données entre les applications:
 ![Répartition de l'utilisation des données entre les applications.](https://media.discordapp.net/attachments/916635074865291324/918950342815780894/unknown.png?width=594&height=373)
