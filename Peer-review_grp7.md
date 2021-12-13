@@ -1,7 +1,7 @@
 # Peer-review projet Dataviz Lyon1 M2 2020-2021
 ### Date : 13/12/2021
-### Groupe auteur de la relecture :  1
-### Groupe sur lequel porte la relecture :  7
+### Groupe auteur de la relecture :  7
+### Groupe sur lequel porte la relecture :  1
 
 ## Problème
 Il s’agit de l’étude des dépenses mensuelles d’un étudiant du groupe 1. Le but est d’aider cet étudiant à catégoriser ses dépenses et les optimiser afin de gérer sa situation financière et comparer les résultats obtenus avec la moyenne des dépenses d’un étudiant en France.
